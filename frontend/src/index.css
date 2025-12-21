@@ -1,0 +1,20 @@
+/* frontend/src/index.css */
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color-scheme: dark;
+  background-color: #0a0a0a; /* Match your App.jsx background */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block; /* We will use Flexbox in App.jsx instead */
+  overflow: hidden; /* Prevents unwanted scrollbars */
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
