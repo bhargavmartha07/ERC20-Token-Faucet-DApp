@@ -14,8 +14,8 @@ const TOKEN_ABI = [
 const FAUCET_ABI = [
   "function requestTokens() external",
   "function remainingAllowance(address user) view returns (uint256)",
-  "function cooldownTime() view returns (uint256)",
-  "function lastAccessTime(address user) view returns (uint256)"
+  "function COOLDOWN_TIME() view returns (uint256)",
+  "function lastClaimAt(address user) view returns (uint256)"
 ];
 
 // FIX: This must be a NAMED EXPORT
